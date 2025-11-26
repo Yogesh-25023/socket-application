@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "@nestjs/mapped-types": "*"
+  },
+  "name": "chat_application",
+  "version": "1.0.0",
+  "description": "Chat application using node js and socket.io with ai",
+  "homepage": "https://github.com/Yogesh-25023/socket-application#readme",
+  "bugs": {
+    "url": "https://github.com/Yogesh-25023/socket-application/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yogesh-25023/socket-application.git"
+  },
+  "license": " MIT",
+  "author": "Yogarajan M",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
